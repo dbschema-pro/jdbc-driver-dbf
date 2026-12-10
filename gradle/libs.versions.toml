@@ -1,8 +1,8 @@
 [versions]
 java = "25"
 slf4j = "2.0.17"
-wisecodersCommonGradle = "36.0.0"
-wisecodersCommonLib = "64.0.0"
+wisecodersCommonGradle = "37.0.0"
+wisecodersCommonLib = "82.0.0"
 
 
 [libraries]
