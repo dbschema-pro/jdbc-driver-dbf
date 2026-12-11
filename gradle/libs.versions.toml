@@ -1,23 +1,17 @@
 [versions]
 java = "25"
-slf4j = "2.0.17"
-wisecodersCommonGradle = "37.0.0"
-wisecodersCommonLib = "82.0.0"
+slf4j = "2.0.20"
+wisecodersCommonGradle = "38.0.0"
+wisecodersCommonLib = "83.0.0"
 
 
 [libraries]
 wisecoders-commonLib-commonSlf4j = { module = "com.wisecoders.common_lib:common-slf4j", version.ref = "wisecodersCommonLib" }
 
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
-javadbf = { module = "com.github.albfernandez:javadbf", version = "1.14.1" }
-h2 = { module = "com.h2database:h2", version = "2.3.232" }
-logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.5.18" }
-
-# test libraries
-junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version = "5.13.3" }
-junit-platformLauncher = { module = "org.junit.platform:junit-platform-launcher", version = "1.13.3" }
-assertj-core = { module = "org.assertj:assertj-core", version = "3.27.3" }
-
+javadbf = { module = "com.github.albfernandez:javadbf", version = "1.14.2" }
+h2 = { module = "com.h2database:h2", version = "2.5.252" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.8" }
 
 [plugins]
 wisecoders-commonGradle-jdbcDriver = { id = "com.wisecoders.common_gradle.jdbc_driver.jdbc-driver", version.ref = "wisecodersCommonGradle" }
